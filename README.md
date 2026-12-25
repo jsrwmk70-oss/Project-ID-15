@@ -9,3 +9,7 @@ Features:
 ● AI-Based Employee Retention Recommendation - Generate suggestions for HR teams to improve employee retention, such as training programs, career growth opportunities, workload changes, and performance-based rewards.
 ● HR Analytics Dashboard and Reporting - Provide an interactive dashboard showing employee attrition trends, department-wise performance, employee satisfaction levels, and predicted attrition risks. Generate reports to support HR decision-making.
 Skills: Python, Pandas, NumPy, Data Visualization, Data Preprocessing, Logistic Regression, Random Forest, XGBoost, Classification, Clustering, NLP, Sentiment Analysis, Explainable AI (SHAP), Scikit-learn & Full Stack Development
+
+
+the work is pending will start pushing codes sooner or later.
+Deadline: 8 JAN 2027
